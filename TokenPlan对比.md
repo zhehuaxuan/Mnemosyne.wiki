@@ -1,10 +1,16 @@
 ---
-**描述**: AI 编程模型 SOAT 排名和国产大模型 Code 能力排行
-**日期**: 2026-07-09
-**标签**: `AI` `LLM` `评测` `编程能力` `SWE-bench` `OpenCompass`
-**来源**: [https://www.swebench.com/leaderboard](https://www.swebench.com/leaderboard)
-**类型**: 评测数据
-**关联**: AI Aggent面试题, 如何让Obsidian+AI形成让AI懂的个人知识库
+**描述**:
+AI 编程模型 SOAT 排名和国产大模型 Code 能力排行
+**日期**:
+2026-07-09
+**标签**:
+`AI` `LLM` `评测` `编程能力` `SWE-bench` `OpenCompass`
+**来源**:
+[https://www.swebench.com/leaderboard](https://www.swebench.com/leaderboard)
+**类型**:
+评测数据
+**关联**:
+AI Aggent面试题, 如何让Obsidian+AI形成让AI懂的个人知识库
 
 ---
 
@@ -75,3 +81,6 @@
 | 模型解决真实 bug 的能力 | **SWE-bench** |
 | 多语言代码编辑综合排名 | **Aider Leaderboard** |
 | 综合中文视角的排名 | **OpenCompass** |
+
+
+// 未完待续

@@ -10,7 +10,7 @@ AI 编程模型 SOAT 排名和国产大模型 Code 能力排行
 **类型**:
 评测数据
 **关联**:
-AI Aggent面试题, 如何让Obsidian+AI形成让AI懂的个人知识库
+../../10-项目/1-AI Agent/AI Agent面试题, 如何让Obsidian+AI形成让AI懂的个人知识库
 
 ---
 
